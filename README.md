@@ -2,7 +2,7 @@
 
 把一张暗色花朵图片转成 24-bit 彩色字符画，作为 fastfetch 的默认 logo。
 
-![Darkflower Fastfetch preview](preview.svg)
+![Darkflower Fastfetch preview](darkflower-preview.svg)
 
 ## 特点
 
