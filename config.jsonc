@@ -8,34 +8,61 @@
         }
     },
     "display": {
+        "separator": " │ ",
+        "percent": {
+            "type": 3,
+            "color": {
+                "green": "#5fd7af",
+                "yellow": "#e0af68",
+                "red": "#f7768e"
+            }
+        },
+        "bar": {
+            "width": 12,
+            "char": {
+                "elapsed": "━",
+                "total": "─"
+            },
+            "border": {
+                "left": "[",
+                "right": "]"
+            },
+            "color": {
+                "total": "#555555",
+                "border": "#555555"
+            }
+        },
         "color": {
             "keys": "light_blue",
-            "title": "light_blue"
+            "title": "light_blue",
+            "separator": "light_blue"
         }
     },
     "modules": [
         "title",
-        "separator",
-        "os",
-        "host",
-        "kernel",
-        "uptime",
-        "packages",
-        "shell",
-        "display",
-        "de",
-        "wm",
-        "theme",
-        "icons",
-        "terminal",
-        "cpu",
-        "gpu",
-        "memory",
-        "swap",
-        "disk",
-        "localip",
-        "battery",
-        "locale",
+        { "type": "separator", "string": "─" },
+        { "type": "os", "key": "🐧 OS           ", "format": "{name} {version} {arch} · Tethys System" },
+        { "type": "host", "key": "💻 Host         " },
+        { "type": "kernel", "key": "🧩 Kernel       " },
+        { "type": "uptime", "key": "⏰ Uptime       " },
+        { "type": "packages", "key": "📦 Packages     " },
+        { "type": "shell", "key": "🐚 Shell        " },
+        { "type": "display", "key": "🖥️ Display      " },
+        { "type": "de", "key": "🏠 Desktop      " },
+        { "type": "wm", "key": "🪟 WM           " },
+        { "type": "theme", "key": "🎨 Theme        " },
+        { "type": "icons", "key": "🖼️ Icons        " },
+        { "type": "terminal", "key": "⌨️ Terminal     " },
+        { "type": "cpu", "key": "⚡ CPU          " },
+        { "type": "gpu", "key": "🎮 GPU          " },
+        { "type": "memory", "key": "🧠 Memory       " },
+        { "type": "swap", "key": "🔄 Swap         " },
+        { "type": "disk", "key": "💾 Disk /       ", "folders": ["/"] },
+        { "type": "disk", "key": "💾 Disk /mnt/c  ", "folders": ["/mnt/c"] },
+        { "type": "disk", "key": "💾 Disk /mnt/d  ", "folders": ["/mnt/d"] },
+        { "type": "localip", "key": "🌐 Local IP eth0" },
+        { "type": "battery", "key": "🔋 Battery      " },
+        { "type": "locale", "key": "🌍 Locale       " },
         "break",
         "colors"
     ]
